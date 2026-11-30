@@ -27,7 +27,7 @@ paths:
           schema:
             type: boolean
           required: false
-          description: Include adult/relationship-focused statements
+          description: Include mature (18+) and relationship-focused statements
           example: false
       responses:
         '200':
