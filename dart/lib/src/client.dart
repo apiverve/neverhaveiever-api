@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/neverhaveiever?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [adult] - Include adult/relationship-focused statements
+/// * [adult] - Include mature (18+) and relationship-focused statements
 class NeverhaveieverClient {
   final String apiKey;
   final String baseUrl;
