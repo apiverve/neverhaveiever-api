@@ -11,7 +11,7 @@ namespace APIVerve.API.NeverHaveIEver
     public class NeverHaveIEverQueryOptions
     {
         /// <summary>
-        /// Include adult/relationship-focused statements
+        /// Include mature (18+) and relationship-focused statements
         /// </summary>
         [JsonProperty("adult")]
         public bool? Adult { get; set; }
